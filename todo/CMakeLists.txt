@@ -67,13 +67,13 @@ juce_add_plugin(
   PRODUCT_NAME
     ${TREMOLO_PLUGIN_NAME}
   VERSION
-    # TODO: add version
+    0.0.0 # add version
   COMPANY_NAME
-    # TODO: add company
+    "toitaIndustries"
   PLUGIN_MANUFACTURER_CODE
-    # TODO: add plugin manufacturer code
+    totind
   PLUGIN_CODE
-    # TODO: add plugin code
+    trmltot
   FORMATS
     Standalone
     AU
